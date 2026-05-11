@@ -1,0 +1,13 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "node .github/scripts/security-hook.js",
+        "windows": "node .github/scripts/security-hook.js",
+        "timeout": 10,
+        "cwd": "${workspaceFolder}"
+      }
+    ]
+  }
+}
